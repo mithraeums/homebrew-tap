@@ -6,18 +6,18 @@ class Hakm < Formula
   head "https://github.com/mithraeums/hako.git", branch: "main"
 
   on_macos do
-    url "https://github.com/mithraeums/hako/releases/download/v0.0.17/hakm-macos-universal.tar.gz"
-    sha256 "8d6df0f75e69ae3b65cbfd4c3c21af15a754020b3291e5412fbe384766513106"
+    url "https://github.com/mithraeums/hako/releases/download/v0.0.19/hakm-macos-universal.tar.gz"
+    sha256 "a6e3420f36e754e1650b880495a8dea86c93f49c62e578f873c235f0342ecbde"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/mithraeums/hako/releases/download/v0.0.17/hakm-linux-x86_64.tar.gz"
-      sha256 "04bc1e0766195ff263d5652f02ffc8fd1c1f4fd5aeea2ae44bbfd9a88f34f11f"
+      url "https://github.com/mithraeums/hako/releases/download/v0.0.19/hakm-linux-x86_64.tar.gz"
+      sha256 "987b603e5b04648a5878016d286f63855029d41380e978d0f547430b48e1259e"
     end
     on_arm do
-      url "https://github.com/mithraeums/hako/releases/download/v0.0.17/hakm-linux-arm64.tar.gz"
-      sha256 "1eac1b4705c097295249c8113b023d09d3a7558a34eba8159696a01971bf147d"
+      url "https://github.com/mithraeums/hako/releases/download/v0.0.19/hakm-linux-arm64.tar.gz"
+      sha256 "c08717988a30c597020a2e6857d2ddc9c17f2b4ee05e77dceb5e219374effb8e"
     end
   end
 

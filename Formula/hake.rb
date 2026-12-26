@@ -6,18 +6,18 @@ class Hake < Formula
   head "https://github.com/mithraeums/hako-edit.git", branch: "main"
 
   on_macos do
-    url "https://github.com/mithraeums/hako-edit/releases/download/v0.2.3/hake-macos-universal.tar.gz"
-    sha256 "ae20d7266aa3ca9b70fd732ff3f85044370603e06b9685812330de585f96bb30"
+    url "https://github.com/mithraeums/hako-edit/releases/download/v0.2.4/hake-macos-universal.tar.gz"
+    sha256 "64f8994c57e196b9b76717ceda3f50109e9212bb373926809a574e6d461dc718"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/mithraeums/hako-edit/releases/download/v0.2.3/hake-linux-x86_64.tar.gz"
-      sha256 "0e63b5515a2b1ea4f80be5940a62c1aaeb8ae73ed4f54390fef1e85dd80e5b67"
+      url "https://github.com/mithraeums/hako-edit/releases/download/v0.2.4/hake-linux-x86_64.tar.gz"
+      sha256 "b4b23dd69a294b9644e6c396d402459c2220e565c87c6adad0e33215d4db2887"
     end
     on_arm do
-      url "https://github.com/mithraeums/hako-edit/releases/download/v0.2.3/hake-linux-arm64.tar.gz"
-      sha256 "d073e78c8cd9d7f37cd3fee28fb20c646811a63f3deda0157951ab2625427887"
+      url "https://github.com/mithraeums/hako-edit/releases/download/v0.2.4/hake-linux-arm64.tar.gz"
+      sha256 "ba5460c1ce1eb45851189e5c63596c2cb7e10969ee09aafd90e236e1523e16e8"
     end
   end
 
