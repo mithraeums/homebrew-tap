@@ -9,18 +9,18 @@ class Hako < Formula
   uses_from_macos "curl"
 
   on_macos do
-    url "https://github.com/mithraeums/hako-code/releases/download/v0.4.9/hako-code-macos-universal.tar.gz"
-    sha256 "651a7cd714971d67da7b2655f1acd034185386f6a965c16b16ec8e2d6047e4dd"
+    url "https://github.com/mithraeums/hako-code/releases/download/v0.4.10/hako-code-macos-universal.tar.gz"
+    sha256 "580d3eda43abb70c51b5d7120a298264e52a613c62429c6aefba2b7f6c9c957f"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/mithraeums/hako-code/releases/download/v0.4.9/hako-code-linux-x86_64.tar.gz"
-      sha256 "4c9f9294e1a485a389f39dfda6430c7da51e6d4f73c1ba9ec5ad75f0f48536a8"
+      url "https://github.com/mithraeums/hako-code/releases/download/v0.4.10/hako-code-linux-x86_64.tar.gz"
+      sha256 "be72120544dc81c02990b53a75fb252d7b980ebff650a67251e712e9c47d529b"
     end
     on_arm do
-      url "https://github.com/mithraeums/hako-code/releases/download/v0.4.9/hako-code-linux-arm64.tar.gz"
-      sha256 "191be6e62b327b77b33075a6560d5d18cf51488c85a2e1db86165f6e4a7ee04d"
+      url "https://github.com/mithraeums/hako-code/releases/download/v0.4.10/hako-code-linux-arm64.tar.gz"
+      sha256 "bc74164e3fe72864c9d2b62dd06859bb8506ea8d317496d6ca33645656537f40"
     end
   end
 
