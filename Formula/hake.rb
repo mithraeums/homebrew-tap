@@ -1,5 +1,5 @@
 class Hake < Formula
-  desc "Vim-style terminal editor in one C file, with an AI pane built in"
+  desc "Terminal editor in one C file: vim, emacs or nano keys, an agent in a pane"
   homepage "https://github.com/mithraeums/hako-edit"
   license "GPL-3.0-or-later"
 
